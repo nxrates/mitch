@@ -170,7 +170,7 @@ id,name,aliases
 01401,NXR Onchain Monad Uniswap V4 mUSD USDC c4105dd1,onchain_monad_uniswap-v4_c4105dd1
 01402,NXR Onchain Ethereum Uniswap V4 mUSD USDC 72daf39b,onchain_ethereum_uniswap-v4_72daf39b
 01403,NXR Onchain Ethereum Uniswap V3 AUSD USDC bafead7c,onchain_ethereum_uniswap-v3_bafead7c
-01404,NXR Onchain Monad Curve AUSD USDC 94264410,onchain_monad_curve_94264410
+01404,NXR Onchain Monad Curve USDT USDC 94264410,onchain_monad_curve_94264410
 01405,NXR Onchain Monad Uniswap V4 AUSD USDC 092b6504,onchain_monad_uniswap-v4_092b6504
 01406,NXR Onchain Ethereum Uniswap V3 AUSD USDT 84f0bde4,onchain_ethereum_uniswap-v3_84f0bde4
 01407,NXR Onchain Monad Uniswap V4 GHO USDC eeb60c8a,onchain_monad_uniswap-v4_eeb60c8a
@@ -351,3 +351,10 @@ id,name,aliases
 01582,NXR Onchain Arbitrum Uniswap V3 WBTC USDC 6985cb98,onchain_arbitrum_uniswap-v3_6985cb98
 01583,NXR Onchain Base Uniswap V4 WBTC USDC f272fa03,onchain_base_uniswap-v4_f272fa03
 01586,NXR Onchain Arbitrum Uniswap V3 CBBTC USDC 9b42809a,onchain_arbitrum_uniswap-v3_9b42809a
+01584,NXR Onchain Ethereum Uniswap V3 USDC USDT 3416cf6c,onchain_ethereum_uniswap-v3_3416cf6c
+01585,NXR Onchain Ethereum Aerodrome Slipstream USDC USDT 2d90ebff,onchain_ethereum_aerodrome-slipstream_2d90ebff
+01587,NXR Onchain Base Uniswap V3 USDC USDT d56da2b7,onchain_base_uniswap-v3_d56da2b7
+01588,NXR Onchain Ethereum Curve USDT USDC bebc4478,onchain_ethereum_curve_bebc4478
+01589,NXR Onchain Base Aerodrome Slipstream USDT USDC a41bc0af,onchain_base_aerodrome-slipstream_a41bc0af
+01590,NXR Onchain Ethereum Uniswap V3 DAI USDC 5777d92f,onchain_ethereum_uniswap-v3_5777d92f
+01591,NXR Onchain Base Aerodrome Slipstream EURC USDC 6eaec4f6,onchain_base_aerodrome-slipstream_6eaec4f6
