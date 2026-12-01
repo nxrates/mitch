@@ -360,3 +360,13 @@ id,name,aliases
 01591,NXR Onchain Base Aerodrome Slipstream EURC USDC 6eaec4f6,onchain_base_aerodrome-slipstream_6eaec4f6
 01592,NXR Onchain Monad Curve USDT USDC 94264410,onchain_monad_curve_94264410
 01593,NXR Onchain Ink Velodrome Slipstream GHO USDT 68ea2123,onchain_ink_velodrome-slipstream_68ea2123
+01594,NXR Onchain Arbitrum Uniswap V3 GHO USDC a8ba6d8c realloc,onchain_arbitrum_uniswap-v3_a8ba6d8c
+01595,NXR Onchain Ethereum Curve USDC USDT bebc4478,onchain_ethereum_curve_bebc4478
+01596,NXR Onchain Monad Curve USDC USDT 94264410,onchain_monad_curve_94264410
+01598,NXR Onchain Ethereum Curve DAI USDC bebc4478,onchain_ethereum_curve_bebc4478
+01599,NXR Onchain Ethereum Uniswap V3 DAI USDT 48da0965,onchain_ethereum_uniswap-v3_48da0965
+01600,NXR Onchain Ethereum Uniswap V4 DAI USDT f6e80885,onchain_ethereum_uniswap-v4_f6e80885
+01601,NXR Onchain Polygon Uniswap V4 DAI USDT e1882ad7,onchain_polygon_uniswap-v4_e1882ad7
+01602,NXR Onchain Ethereum Fluid USDe USDT f063bd20 realloc,onchain_ethereum_fluid_f063bd20
+01607,NXR Onchain Ethereum Aerodrome Slipstream FXUSD USDC e3fa9e3e,onchain_ethereum_aerodrome-slipstream_e3fa9e3e
+01608,NXR Onchain Ethereum Curve FXUSD USDC 5018be88,onchain_ethereum_curve_5018be88
