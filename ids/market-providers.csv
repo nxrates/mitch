@@ -360,3 +360,6 @@ id,name,aliases
 01591,NXR Onchain Base Aerodrome Slipstream EURC USDC 6eaec4f6,onchain_base_aerodrome-slipstream_6eaec4f6
 01592,NXR Onchain Monad Curve USDT USDC 94264410,onchain_monad_curve_94264410
 01609,NXR Onchain Base Uniswap V4 OUSD USDC df5bde0f,onchain_base_uniswap-v4_df5bde0f
+01610,OKX Swap,okx_swap
+01611,Gate.io Futures,gate_perp
+01612,Bitget Futures,bitget_perp
