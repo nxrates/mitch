@@ -1,0 +1,52 @@
+From 58e2b904a2ce3fb034164b80d31ce8a561915021 Mon Sep 17 00:00:00 2001
+From: Paul de Renty <paul@nxrates.com>
+Date: Tue, 1 Dec 2026 15:22:55 +0700
+Subject: [PATCH 1/2] feat(ids): GHO Ink USDT0 pool 1593
+
+---
+ ids/market-providers.csv | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/ids/market-providers.csv b/ids/market-providers.csv
+index f94e7a5..ae2cb58 100644
+--- a/ids/market-providers.csv
++++ b/ids/market-providers.csv
+@@ -359,3 +359,4 @@ id,name,aliases
+ 01590,NXR Onchain Ethereum Uniswap V3 DAI USDC 5777d92f,onchain_ethereum_uniswap-v3_5777d92f
+ 01591,NXR Onchain Base Aerodrome Slipstream EURC USDC 6eaec4f6,onchain_base_aerodrome-slipstream_6eaec4f6
+ 01592,NXR Onchain Monad Curve USDT USDC 94264410,onchain_monad_curve_94264410
++01593,NXR Onchain Ink Velodrome Slipstream GHO USDT 68ea2123,onchain_ink_velodrome-slipstream_68ea2123
+-- 
+2.50.1 (Apple Git-155)
+
+
+From 32a8e3c240b4314e9111ecc50fabc3803651bc67 Mon Sep 17 00:00:00 2001
+From: Paul de Renty <paul@nxrates.com>
+Date: Tue, 1 Dec 2026 16:12:58 +0700
+Subject: [PATCH 2/2] feat(ids): wave-2 stable pool ids 1594-1608
+
+---
+ ids/market-providers.csv | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+diff --git a/ids/market-providers.csv b/ids/market-providers.csv
+index ae2cb58..21612d3 100644
+--- a/ids/market-providers.csv
++++ b/ids/market-providers.csv
+@@ -360,3 +360,13 @@ id,name,aliases
+ 01591,NXR Onchain Base Aerodrome Slipstream EURC USDC 6eaec4f6,onchain_base_aerodrome-slipstream_6eaec4f6
+ 01592,NXR Onchain Monad Curve USDT USDC 94264410,onchain_monad_curve_94264410
+ 01593,NXR Onchain Ink Velodrome Slipstream GHO USDT 68ea2123,onchain_ink_velodrome-slipstream_68ea2123
++01594,NXR Onchain Arbitrum Uniswap V3 GHO USDC a8ba6d8c realloc,onchain_arbitrum_uniswap-v3_a8ba6d8c
++01595,NXR Onchain Ethereum Curve USDC USDT bebc4478,onchain_ethereum_curve_bebc4478
++01596,NXR Onchain Monad Curve USDC USDT 94264410,onchain_monad_curve_94264410
++01598,NXR Onchain Ethereum Curve DAI USDC bebc4478,onchain_ethereum_curve_bebc4478
++01599,NXR Onchain Ethereum Uniswap V3 DAI USDT 48da0965,onchain_ethereum_uniswap-v3_48da0965
++01600,NXR Onchain Ethereum Uniswap V4 DAI USDT f6e80885,onchain_ethereum_uniswap-v4_f6e80885
++01601,NXR Onchain Polygon Uniswap V4 DAI USDT e1882ad7,onchain_polygon_uniswap-v4_e1882ad7
++01602,NXR Onchain Ethereum Fluid USDe USDT f063bd20 realloc,onchain_ethereum_fluid_f063bd20
++01607,NXR Onchain Ethereum Aerodrome Slipstream FXUSD USDC e3fa9e3e,onchain_ethereum_aerodrome-slipstream_e3fa9e3e
++01608,NXR Onchain Ethereum Curve FXUSD USDC 5018be88,onchain_ethereum_curve_5018be88
+-- 
+2.50.1 (Apple Git-155)
+
